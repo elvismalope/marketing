@@ -10,7 +10,7 @@ Business details (name, website, phone, address, hours, areas, categories) are m
 
 | Time | Task | Owner Needed? |
 | :--- | :--- | :--- |
-| **0:00 – 0:15** | Create GBP profile, set as Service-Area Business, add categories, hours, description, and all 8 services | Yes (signed into owner's Google account) |
+| **0:00 – 0:15** | Create GBP profile, set as Service-Area Business, add categories, hours, description, and all services (section 2) | Yes (signed into owner's Google account) |
 | **0:15 – 0:25** | Record & submit the 2-minute Google verification video outside/inside at `2 Bahamas Cres` | Yes (owner's phone) |
 | **0:25 – 0:45** | Gather 10–12 real job photos from WhatsApp/phone galleries + take 2–3 fresh photos of van/tools/team; upload all 10–15 | Yes (send photos via WhatsApp) |
 | **0:45 – 0:60** | Add your developer Google account as **Manager**, fix the *"Pretoia"* typo on `/contact`, and list first 10 past clients for reviews | Quick sign-off |
@@ -40,22 +40,53 @@ Business details (name, website, phone, address, hours, areas, categories) are m
   * `Electrical installation service`
 * **Opening Hours:** Monday – Saturday: `07:30 – 20:00`, Sunday: `Closed` *(Avoid "Open 24 hours" unless someone answers calls overnight.)*
 * **Services List (Add under Edit Services):**
-  1. Appliance Repairs (Fridges, Washing Machines, Dishwashers, Stoves & Ovens)
-  2. Solar Installation (Grid-Tied & Off-Grid PV Systems)
-  3. Electrical Services & Certificates of Compliance (CoC)
-  4. Battery Backup & Inverter Installations
-  5. Gate Motors (Sliding & Swing Gate Automation)
-  6. Electric Fence Installations & Maintenance (SANS-Compliant)
-  7. DSTV Installations & Signal Repairs
-  8. Appliance Sales & Installation
+  * **Pick from Google's existing list (under Appliance repair service):**
+    ```
+    Refrigerator/freezer repair
+    Freezer repair
+    Refrigerator repair
+    Dishwasher repair
+    Washing machine repair
+    Dryer repair
+    Oven repair
+    Stove & cooktop repair
+    Microwave repair
+    Exhaust hood repairs
+    Household appliance installation
+    ```
+  * **Custom services, commercial and industrial (use "Create your own"):**
+
+    | Service name | Description (max 300 characters) |
+    | :--- | :--- |
+    | Commercial freezer repair | Repair and servicing of commercial freezers, including compressor, thermostat, fan, door seal and defrost faults, for shops, restaurants and food businesses. |
+    | Commercial refrigerator repair | Fast repair of commercial fridges, display chillers and under-counter units to protect your stock and keep you trading. |
+    | Walk-in cold room repair | Diagnosis and repair of walk-in freezers and cold rooms, including refrigeration units, evaporators, door seals and temperature controls. |
+    | Industrial freezer repair | Repair and maintenance of industrial freezers and blast freezers used in food processing, storage and distribution. |
+    | Commercial kitchen appliance repair | Repair of commercial ovens, stoves, fryers, grills and extraction equipment for restaurants, hotels and catering businesses. |
+    | Commercial dishwasher repair | Repair of commercial and glasswasher dishwashers, including pumps, heating elements and drainage faults. |
+    | Commercial ice machine repair | Repair and servicing of commercial ice makers, including water supply, freezing and cleaning faults. |
+    | Commercial laundry equipment repair | Repair of commercial washers and dryers for laundromats, hotels and care facilities. |
+    | Refrigeration maintenance contracts | Scheduled preventive maintenance for commercial and industrial refrigeration to reduce breakdowns and extend equipment life. |
+    | Emergency appliance repair | Urgent call-outs for equipment failures, including freezer breakdowns that put stock at risk. |
+  * **Custom services, other trades:**
+    ```
+    Solar Installation (Grid-Tied & Off-Grid PV Systems)
+    Electrical Services & Certificates of Compliance (CoC)
+    Battery Backup & Inverter Installations
+    Gate Motors (Sliding & Swing Gate Automation)
+    Electric Fence Installations & Maintenance (SANS-Compliant)
+    DSTV Installations & Signal Repairs
+    Appliance Sales & Installation
+    ```
+  * Only list what CES actually services. Remove any item they do not offer. Optional secondary category to consider: `Refrigeration service` (check it appears in the South Africa category search).
 
 ---
 
 ## 3. Ready-to-Paste Business Description
 
-> **Before pasting:** the "15 years" and "24/6 emergency support" claims are unverified or conflict with the opening hours. See TBC items in [facts.md](facts.md).
+> **Before pasting:** the "15 years" claim is unverified (see TBC items in facts.md). The old "24/6 emergency support" line was removed because it conflicts with the opening hours, and Google's description limit is 750 characters.
 
-> CES All Electrical is a certified electrical, solar, and appliance repair specialist based in Roodepoort, serving homes and businesses across Johannesburg, Randburg, Fourways, Sandton, Midrand, and Pretoria. With over 15 years of hands-on experience, our qualified team handles residential and commercial appliance repairs (fridges, washing machines, stoves, dishwashers), registered electrical work and Certificates of Compliance (CoCs), PV solar and inverter battery backup systems, gate motors, SANS-compliant electric fencing, and DSTV installations. Fast same-day or next-day callouts, upfront quotes, and 24/6 emergency support.
+> CES All Electrical is an appliance repair and installation specialist in Roodepoort, serving homes and businesses across Johannesburg, Randburg, Fourways, Sandton, Midrand, Centurion and Pretoria. With over 15 years of hands-on experience, we repair and install household and commercial appliances, including fridges, freezers, walk-in cold rooms, ice machines, dishwashers, washing machines, dryers, stoves, ovens and laundry equipment. We also service industrial freezers and refrigeration. Need more than a repair? We also handle electrical wiring and installation, and solar installation. Same-day or next-day callouts and upfront quotes.
 
 ---
 
@@ -75,7 +106,7 @@ Google typically requires a **single, unedited 1–2 minute video** recorded fro
 - [ ] **Team & Credentials (3–4 photos):** Technicians in uniform/branded shirts, team beside a job or vehicle, CoC/PV Solar certificate display.
 - [ ] **Vehicles & Tools (2–3 photos):** Service vehicle parked on-site, organized tool kit and testing equipment.
 - [ ] **Electrical & Solar Jobs (4–5 photos):** Clean DB board wiring, mounted inverter + lithium battery wall setup, rooftop solar panels, gate motor or electric fence energizer install.
-- [ ] **Appliance Repairs (2–3 photos):** Technician repairing a fridge, washing machine, or stove/oven on-site.
+- [ ] **Appliance Repairs (2–3 photos):** Technician repairing a fridge, washing machine, or stove/oven on-site, plus a commercial freezer or cold room job if available.
 
 ---
 
