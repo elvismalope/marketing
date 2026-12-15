@@ -1,4 +1,4 @@
-# CES All Electrical — Partnership Pitch, 90-Day Rollout & Technical Spec
+# CES All Electrical: Partnership Pitch and 90-Day Rollout
 
 **Client:** CES All Electrical (`https://www.cesallelectrical.co.za/`)  
 **Location:** 2 Bahamas Cres, Cosmo City, Roodepoort, 2188  
@@ -48,7 +48,7 @@
   * Replace the 2 static testimonials with a **live Google Reviews widget** once the first 10–15 Google reviews are live.
   * Update callback SLA copy from *"2 hours"* to **15–30 minutes** during business hours.
   * State exact workmanship warranty terms (e.g., 6 months) and call-out/diagnostic fee policy upfront.
-  * Deploy the **Lead Logger + Magic-Link Status Updater** (see Section 4).
+  * Deploy the **Lead Logger + Magic-Link Status Updater** (see [Section 3](#3-technical-spec)).
 
 ### Phase 2: Days 31–60 — Local SEO & Conversion Optimization
 * **Suburb Landing Pages (Unique Copy, No Copy-Paste):**
@@ -72,81 +72,9 @@
 
 ---
 
-## 3. Technical Spec: Lead-Attribution Logger & Magic-Link Workflow
+## 3. Technical spec
 
-### Architecture Overview
-* **Frontend:** `cesallelectrical.co.za` (booking form + tracked WhatsApp buttons).
-* **Backend / API:** Lightweight Node/Next.js or serverless API + PostgreSQL (e.g., Supabase) hosted in your private repo.
-* **Notifications:** Instant alert to CES dispatcher/owner via WhatsApp (`wa.me` / WhatsApp Cloud API) or email/SMS with a **1-tap Magic Link** (no login required for technicians).
-
-### Lead Status Lifecycle
-`New` → `Quoted` → `Completed` → `Review Sent` *(or `Lost / Unreachable`)*
-
-### Database Schema (PostgreSQL / Supabase)
-
-```sql
-CREATE TABLE leads (
-  id              BIGSERIAL PRIMARY KEY,
-  ref_code        TEXT UNIQUE NOT NULL,        -- e.g., 'CES-104'
-  created_at      TIMESTAMPTZ DEFAULT NOW(),
-  source_channel  TEXT NOT NULL,               -- 'web_form' | 'whatsapp_click'
-  source_page     TEXT,                        -- e.g., '/appliance-repairs-roodepoort/'
-  customer_name   TEXT NOT NULL,
-  customer_phone  TEXT NOT NULL,
-  suburb          TEXT NOT NULL,
-  service_type    TEXT NOT NULL,               -- 'appliance_repair' | 'solar' | 'electrical' | 'gate_motor' | etc.
-  notes           TEXT,
-  status          TEXT NOT NULL DEFAULT 'New', -- 'New' | 'Quoted' | 'Completed' | 'Review Sent' | 'Lost'
-  quoted_amount   NUMERIC(10, 2),
-  final_amount    NUMERIC(10, 2),
-  partner_fee     NUMERIC(10, 2),
-  magic_token     TEXT UNIQUE NOT NULL,        -- random 32-char token for 1-tap status updates
-  updated_at      TIMESTAMPTZ DEFAULT NOW()
-);
-
-CREATE TABLE lead_events (
-  id              BIGSERIAL PRIMARY KEY,
-  lead_id         BIGINT REFERENCES leads(id) ON DELETE CASCADE,
-  old_status      TEXT,
-  new_status      TEXT NOT NULL,
-  note            TEXT,
-  created_at      TIMESTAMPTZ DEFAULT NOW()
-);
-```
-
-### Core Endpoints
-
-1. **`POST /api/leads`** (Booking Form Submission)
-   * Validates inputs (`customer_name`, `customer_phone`, `suburb`, `service_type`, `notes`) + honeypot/rate-limit check to block bots.
-   * Generates `ref_code` (`CES-XXX`) and `magic_token`.
-   * Inserts record with `status = 'New'`.
-   * Sends alert to CES dispatcher containing job details + magic link:
-     `https://ops.yourdomain.com/job/{magic_token}`
-
-2. **`GET /go/whatsapp`** (Tracked WhatsApp Click)
-   * Triggered from a quick 2-field modal (`Name`, `Suburb`, optional `Service`) or directly with `source_page` query param.
-   * Logs a `New` lead record with `ref_code`.
-   * Redirects (`302`) to:
-     `https://wa.me/27844846647?text=Hi%20CES%2C%20I%20need%20help%20with%20{service}%20in%20{suburb}.%20(Ref%3A%20{ref_code})`
-
-3. **`GET /job/:magic_token`** (Zero-Login Technician/Owner View)
-   * Displays job summary (`ref_code`, `customer_name`, `customer_phone` as a tap-to-call link, `suburb`, `service_type`, current `status`).
-   * Renders 4 large mobile-friendly action buttons:
-     * **Mark Quoted** (input: `quoted_amount`)
-     * **Mark Completed** (input: `final_amount`)
-     * **Send Review Link** (opens `https://wa.me/{customer_phone}?text=...` pre-filled with the Google Review message and sets status to `Review Sent`)
-     * **Mark Lost** (optional reason)
-
-4. **`POST /api/job/:magic_token/status`**
-   * Validates `magic_token` and new status transition.
-   * Updates `leads` (`status`, `quoted_amount`/`final_amount`, `updated_at`) and inserts an audit row into `lead_events`.
-
-5. **`GET /admin/dashboard`** (Partner + Client Reporting View)
-   * Password-protected view for you and CES showing:
-     * Leads by Status (`New`, `Quoted`, `Completed`, `Review Sent`, `Lost`)
-     * Breakdown by Suburb and Service Type
-     * Stale Lead Alert (`status = 'New'` older than 48 hours)
-     * Total Completed Revenue (R) and calculated Partner Fee (R) for transparent monthly/Day-90 reconciliation.
+Moved to [../spec/lead-logger.md](../spec/lead-logger.md) and [../spec/schema.sql](../spec/schema.sql).
 
 ---
 

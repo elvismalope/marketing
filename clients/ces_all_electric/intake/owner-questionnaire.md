@@ -51,7 +51,7 @@
   - *Answer:* ________
 - [ ] **10–15 real photos:** Can you WhatsApp me 10–15 real photos of your team, branded vehicles, clean DB boards, solar/inverter setups, and appliance repairs?
   - *Answer:* ________
-- [ ] **Past happy clients list:** Can you pull **20–30 happy customers from the last 3–6 months** using the capture template in Section 6 so we can start dripping Google Review requests once the profile is verified?
+- [ ] **Past happy clients list:** Can you pull **20–30 happy customers from the last 3–6 months** using the template in Section 6 so we can start dripping Google Review requests once the profile is verified?
   - *Answer:* ________
 
 ---
@@ -69,39 +69,6 @@
 
 ---
 
-## 6. Past Happy Clients Capture Template & WhatsApp Review Scripts
+## 6. Past happy clients and review requests
 
-### Client List Capture Table (CSV / Google Sheet Format)
-Ask the CES owner (or admin) to fill in these 5 columns—or simply forward WhatsApp chats with these details so you can load them into your `wa.me` generator:
-
-| Client Name | WhatsApp Number | Suburb | Service / Appliance Fixed | Approx. Job Month |
-| :--- | :--- | :--- | :--- | :--- |
-| *e.g., Elvis M.* | *082 000 0000* | *Fourways* | *Washing machine repair* | *Oct 2026* |
-| | | | | |
-| | | | | |
-
-### Tailored WhatsApp Review Templates (Send 5–10/day from `084 484 6647`)
-
-**1. Appliance Repair**
-> Hi [Client Name], it's [Your Name] from CES All Electrical! Hope your [fridge / washing machine / stove] in [Suburb] is still running smoothly.
->
-> We're growing our Google profile so more local homeowners can find us. If you were happy with our work, would you mind taking 30 seconds to leave us a quick honest review here?
-> [Insert Google Review Link]
->
-> Even a short line mentioning what we fixed in [Suburb] really helps our small business. Thank you!
-
-**2. Solar & Battery Backup**
-> Hi [Client Name], it's [Your Name] from CES All Electrical. Hope your solar/inverter system in [Suburb] is keeping the lights on!
->
-> We're building up our Google reviews so more homeowners can find a certified installer. If you were happy with the installation, could you spare 30 seconds to share an honest review here?
-> [Insert Google Review Link]
->
-> Thank you again for trusting us with your home!
-
-**3. Electrical / CoC / Gate Motors & Security**
-> Hi [Client Name], it's [Your Name] from CES All Electrical. Thank you again for trusting us with your [electrical / CoC / gate motor / electric fence] work in [Suburb].
->
-> If you were happy with our service, would you mind taking 30 seconds to leave us a quick honest review on Google?
-> [Insert Google Review Link]
->
-> Mentioning the work we did in [Suburb] really helps local customers find us. Appreciate your support!
+Fill in [../reviews/past-clients.csv](../reviews/past-clients.csv) (client name, WhatsApp number, suburb, service, job month). Message templates: [../reviews/whatsapp-templates.md](../reviews/whatsapp-templates.md).

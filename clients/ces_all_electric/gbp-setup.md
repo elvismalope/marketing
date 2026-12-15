@@ -1,9 +1,7 @@
-# CES All Electrical — Google Business Profile Registration & Verification Plan
+# CES All Electrical: Google Business Profile Registration and Verification Plan
 
-**Business Name:** CES All Electrical  
-**Website:** `https://www.cesallelectrical.co.za/`  
-**Phone / WhatsApp:** `084 484 6647`  
-**Verification Address:** `2 Bahamas Cres, Cosmo City, Roodepoort, 2188`  
+Business details (name, website, phone, address, hours, areas, categories) are maintained in [facts.md](facts.md). Settings below mirror it. Update facts.md first if anything changes.
+
 **Estimated Hands-On Time:** 60 minutes (one sit-down with the owner) + 1–5 business days for Google verification approval  
 
 ---
@@ -55,6 +53,8 @@
 
 ## 3. Ready-to-Paste Business Description
 
+> **Before pasting:** the "15 years" and "24/6 emergency support" claims are unverified or conflict with the opening hours. See TBC items in [facts.md](facts.md).
+
 > CES All Electrical is a certified electrical, solar, and appliance repair specialist based in Roodepoort, serving homes and businesses across Johannesburg, Randburg, Fourways, Sandton, Midrand, and Pretoria. With over 15 years of hands-on experience, our qualified team handles residential and commercial appliance repairs (fridges, washing machines, stoves, dishwashers), registered electrical work and Certificates of Compliance (CoCs), PV solar and inverter battery backup systems, gate motors, SANS-compliant electric fencing, and DSTV installations. Fast same-day or next-day callouts, upfront quotes, and 24/6 emergency support.
 
 ---
@@ -83,11 +83,4 @@ Google typically requires a **single, unedited 1–2 minute video** recorded fro
 
 1. **Add Manager Access:** In GBP → *Business Profile settings → People and access → Add*, invite your developer Google account as **Manager** (CES stays **Primary Owner**).
 2. **Copy Direct Review Link:** Once verified (1–5 business days), click **Ask for reviews** in the GBP dashboard to copy the `g.page/r/.../review` link.
-3. **Start the WhatsApp Review Drip:** Send **5–10 messages per day** to recent happy clients (never 30+ in one day):
-
-> Hi [Client Name], hope you're well! It's [Your Name] from CES All Electrical. Thank you again for trusting us with your [appliance repair / solar / electrical work] in [Suburb].
->
-> We're growing our Google profile so more local homeowners can find us. If you were happy with our work, would you mind taking 30 seconds to leave us a quick honest review here?
-> [Insert Google Review Link]
->
-> Even a short line mentioning what we helped you with really helps our small business. Thank you!
+3. **Start the WhatsApp review drip:** follow [reviews/whatsapp-templates.md](reviews/whatsapp-templates.md) (5–10 messages per day, never 30+).
