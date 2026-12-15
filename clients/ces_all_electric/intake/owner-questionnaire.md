@@ -33,7 +33,7 @@
       - A call-out fee of **R650** applies if the client does not proceed with the repair.
       - If the client proceeds, the call-out fee is converted into labour covering the diagnosis and the repair.
 - [ ] **Free quotes policy:** Are on-site quotes for solar, gate motors, electric fencing, and CoCs **100% free**, or is there a travel fee outside Roodepoort?
-  - *Answer:* On-site call-outs are limited to a maximum of 1 hour. Replacement quotes are free over the phone.
+  - *Answer:* On-site call-outs are limited to a maximum of 1 hour. Quotes for replacing a gate motor or an appliance are free over the phone.
 - [ ] **Exact warranty duration:** How long is your warranty on **workmanship and parts** (e.g., 3, 6, or 12 months), and does it differ between appliance repairs and solar installations?
   - *Answer:* 6-month warranty on workmanship and 3-month warranty on parts. Where the manufacturer provides a warranty on a part, that warranty applies. Where it does not, the 3-month parts warranty applies.
 
@@ -48,7 +48,7 @@
 - [ ] **Priority suburbs:** Which suburbs can your vans reach quickly without losing money on fuel/travel (Roodepoort, Randburg, Fourways, Sandton, Midrand, Krugersdorp, Pretoria)?
   - *Answer:* ________
 - [ ] **On-site vs. workshop repairs:** Do you complete repairs on-site, or do you sometimes collect appliances for workshop testing?
-  - *Answer:* Approximately 98% of repairs are completed on site. The remaining 2% are collected for workshop repair.
+  - *Answer:* Approximately 95% of repairs are completed on site. The remaining 5% are done at the workshop, depending on machinery requirements and the electrical impact of the appliance.
 - [ ] **Lead alert recipient(s):** Who should receive instant WhatsApp/email alerts when a new lead is logged—you directly, an office admin, or specific technicians by area?
   - *Answer:* WhatsApp and email for now. A dedicated business number may be needed.
 

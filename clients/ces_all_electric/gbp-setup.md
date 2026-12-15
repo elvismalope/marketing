@@ -38,7 +38,7 @@ Business details (name, website, phone, address, hours, areas, categories) are m
   * `Solar energy equipment supplier`
   * `Security system supplier`
   * `Electrical installation service`
-* **Opening Hours:** Monday – Saturday: `07:30 – 20:00`, Sunday: `Closed` *(Avoid "Open 24 hours" unless someone answers calls overnight.)*
+* **Opening Hours:** Monday – Saturday: `08:00 – 19:00`, Sunday: `Closed` *(Avoid "Open 24 hours" unless someone answers calls overnight.)*
 * **Services List (Add under Edit Services):**
   * **Pick from Google's existing list (under Appliance repair service):**
     ```

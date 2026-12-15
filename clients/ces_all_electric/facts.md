@@ -12,7 +12,7 @@ Items marked **TBC** are undecided or unverified. Confirm with the owner before 
 | Phone / WhatsApp | 084 484 6647 (`wa.me/27844846647`) |
 | Verification address | 2 Bahamas Cres, Cosmo City, Roodepoort, 2188 |
 | Profile type | Service-Area Business (hide address from customers) |
-| Opening hours | Mon–Sat 07:30–20:00, Sun closed |
+| Opening hours | Mon–Sat 08:00–19:00, Sun closed |
 
 ## Service areas
 
@@ -42,7 +42,7 @@ Krugersdorp is mentioned in the intake questionnaire. **TBC** whether to include
 | Callback time | 15–30 min in business hours (the pitch says 30 min; the live site says 2 hours) | **TBC**, owner must confirm in the intake questionnaire |
 | Workmanship warranty | 6 or 12 months | **TBC** |
 | Call-out / diagnostic fee | Competitor model: free if repaired, R500 if declined | **TBC** |
-| Emergency support | GBP description says "24/6", but hours end at 20:00 | **TBC**, remove the claim unless someone answers overnight |
+| Emergency support | GBP description says "24/6", but hours end at 19:00 | **TBC**, remove the claim unless someone answers overnight |
 | "Over 15 years" experience | Used in the GBP description | **TBC**, unverified |
 | "5.0 from 5,000+ customers" | Claim on the live site | **TBC**, unverified |
 
